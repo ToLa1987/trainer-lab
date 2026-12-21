@@ -1,14 +1,17 @@
-# TRAINER-LAB V0.70.1 – erste technische Testversion
+# TRAINER-LAB V0.72.8 – konsolidierter Teststand
 
-Noch nicht öffentlich freigegeben. Rechte an Übungen, Texten, Grafiken und Logos zuerst klären.
+37 Übungen, vier aktive Schwerpunkte. Basis V0.72.5c; Regression V0.72.7: 64 identische Pläne. Nur Versionskennzeichnung, Cache-Name und Dokumentation geändert.
 
-## GitHub Pages
-Nach Freigabe die fünf Laufzeitdateien und .nojekyll in ein Repository hochladen. Unter Settings → Pages → Deploy from a branch → main / (root) auswählen. Die bereitgestellte HTTPS-Adresse öffnen. Auf iPhone in Safari über Teilen → Zum Home-Bildschirm installieren. Auf Android im Browser das Installationsmenü nutzen, sofern angeboten.
+## Installation und Abnahme
+Nur in einer Umgebung mit geklärten Nutzungsrechten bereitstellen. Alle neun Dateien gemeinsam in das Repository-Hauptverzeichnis übernehmen, einschließlich .nojekyll, recipes.js und topics.js. GitHub Pages über HTTPS öffnen. Vor Update gespeicherte Trainings sichern und Backup exportieren. Kein Update während laufendem Training. Browserdaten nicht löschen.
 
-## Abnahme
-Erst online laden, dann Flugmodus einschalten und neu öffnen. Trainingsplan erstellen, Live-Training starten, App schließen und wieder öffnen. Sprachcoach separat testen. Update mit laufendem Training und gespeicherten Plänen prüfen. Browserdaten nicht löschen: lokale Trainingsdaten können dadurch verloren gehen.
+1. Einstellungen öffnen: Version V0.72.8 kontrollieren.
+2. Bibliothek öffnen: 37 Übungen und vier aktive Schwerpunkte kontrollieren.
+3. D-Jugend, Passspiel, 12 Spieler, 90 Minuten, halbes Großfeld: Plan erstellen und speichern.
+4. Einen älteren gespeicherten Plan öffnen und mit dem Original vergleichen.
+5. Nach vollständigem Online-Laden App schließen, Flugmodus aktivieren, erneut öffnen und Plan erstellen.
+6. Flugmodus beenden, Updateprüfung und Sprachansage testen. Live-Training starten, pausieren und fortsetzen.
+7. Fehler mit Gerät, Version, Schritten und Screenshot dokumentieren.
 
-GitHub Pages ist nicht automatisch privat, auch bei privatem Repository. Keine Veröffentlichung vor Rechteprüfung. Keine Lizenz für fremde Inhalte wird durch dieses Paket erteilt.
-
-## Teststatus
-Technischer Teststand, keine öffentliche Rechtefreigabe. Offline-Installation und Update auf echten Smartphones noch offen.
+## Grenzen
+Reale externe Dateiladung, Offline-Nutzung, Update und iPhone-Abnahme offen. Vier Kompaktübungen behalten timing=null. Neun vorbereitete Schwerpunkte bleiben deaktiviert. Rechte an Übungen, Medien und Logo nicht abschließend geklärt. Keine öffentliche Freigabe. Produktionswerkzeuge bleiben außerhalb des App-Pakets.
