@@ -149,3 +149,27 @@ V0.73.13: Kontrollierter interner Smartphone-Test. App- und Worker-Version synch
 
 ## V0.74.00 – Beta-Kandidat
 Versionsanzeigen synchronisiert. 75 neue Übungen bleiben Entwürfe; keine Rechtefreigabe. Öffentliche Bereitstellung erst nach eigener Rechteentscheidung. Historische Hinweise gelten für die jeweiligen Entwicklungsstände.
+
+V0.74.01: Bibliotheksvorschau ohne Legende, Live-Aktionen und Versionshistorie korrigiert.
+
+V0.74.02: Fixed bottom navigation, four equal tabs, safe-area spacing.
+
+V0.74.03: Consolidated bottom navigation CSS; no training logic changes.
+
+V0.74.04: Bereinigung redundanter Basis-CSS-Regeln und alter Sticky-Plan-Regeln.
+
+V0.74.06: Torschuss in Schwerpunktauswahl, gemeinsamer Startbutton; Entwurfsstatus unverändert.
+
+V0.74.08: Exercise layout CSS consolidation, explicit field counts, organisation collapsed.
+
+V0.74.10: Abschlusskarte für reguläres Live-Training, geplante Dauer, Spieler, Phasen und freiwillige Bewertung.
+
+V0.74.11: Bibliotheks-CSS konsolidiert, alte ungenutzte Darstellung entfernt, Organisation in Details.
+
+V0.74.12: Compact history; hide empty development and zero-count chart entries.
+
+V0.74.13: Einstellungen, Versionshistorie und App-Bestätigungsdialoge.
+
+V0.74.14: identical top-level CSS declarations removed; responsive rules retained.
+
+V0.74.20: Konsolidierter Smartphone-Teststand auf Basis V0.74.19. Nur Versionsverwaltung und Dokumentation angepasst. Entwurfsstatus und Rechteprüfung unverändert.
