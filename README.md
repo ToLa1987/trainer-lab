@@ -1,11 +1,11 @@
-# TRAINER-LAB V0.72.27 – konsolidierter UX-Teststand
+# TRAINER-LAB V0.72.12 – konsolidierter Teststand
 
-37 Übungen, vier aktive Schwerpunkte. Basis V0.72.27j.3; Abschlussprüfung 27j.4. Nur Versionskennzeichnung, Cache-Name und Dokumentation geändert.
+37 Übungen, vier aktive Schwerpunkte. Basis V0.72.5c; Regression V0.72.7: 64 identische Pläne. Nur Versionskennzeichnung, Cache-Name und Dokumentation geändert.
 
 ## Installation und Abnahme
 Nur in einer Umgebung mit geklärten Nutzungsrechten bereitstellen. Alle neun Dateien gemeinsam in das Repository-Hauptverzeichnis übernehmen, einschließlich .nojekyll, recipes.js und topics.js. GitHub Pages über HTTPS öffnen. Vor Update gespeicherte Trainings sichern und Backup exportieren. Kein Update während laufendem Training. Browserdaten nicht löschen.
 
-1. Einstellungen öffnen: Version V0.72.27 kontrollieren.
+1. Einstellungen öffnen: Version V0.72.12 kontrollieren.
 2. Bibliothek öffnen: 37 Übungen und vier aktive Schwerpunkte kontrollieren.
 3. D-Jugend, Passspiel, 12 Spieler, 90 Minuten, halbes Großfeld: Plan erstellen und speichern.
 4. Einen älteren gespeicherten Plan öffnen und mit dem Original vergleichen.
@@ -76,4 +76,76 @@ V0.72.27j.2: Bibliotheksdetails und fachliche Prüfung erst beim Öffnen erzeuge
 
 V0.72.27j.3: Live-Timer kompakter, Zeitaufteilung in Optionen, Coaching bei der Übung, nächste Phase als sticky Bedienleiste.
 
-V0.72.27: Konsolidierter Teststand nach UX-Überarbeitung. Keine neuen Funktionen.
+## V0.73.09a - private development build
+75 draft records in recipeDatabase.drafts; existing exercises unchanged. Media paths are references only. Do not deploy publicly: review and rights unresolved.
+
+V0.73.09b: 375 lokale Entwurfsmedien, Offline-Precache und Sprachadapter. Keine Generatorfreigabe. Nicht öffentlich bereitstellen.
+
+V0.73.09c: interne Entwurfsauswahl nach Haupt-/Nebenschwerpunkt, Alter, Phase, Gruppengröße inklusive TW/Zuspieler und Feldmaßen. Material nur nach expliziter Bestätigung je Übung. Keine automatische Gruppenteilung oder Freigabe; bestehender Generator unverändert.
+
+V0.73.09d: Torschuss-Vorschau mit gruppenbezogener Kandidatenauswahl; keine Freigabe, keine vollständige Planung.
+
+V0.73.09e: Bibliothek mit gesperrten Medienentwürfen; nicht veröffentlichen.
+
+V0.73.09f: conservative draft organisation preview; one coach per group, 3 m planning margins, no confirmed keepers in UI, no release or material quantity validation.
+
+V0.73.09g: Vorläufige Materialrichtwerte und Rollenaufteilung; unbekannte Bestände bleiben offen. Keine Freigabe.
+
+V0.73.09h: Vorschau für zwei unterschiedliche Stationen, feste Gruppen, gemeinsame Materialprüfung. Keine Freigabe.
+
+V0.73.09i.2: Vierphasige interne Trainingsvorschau; Lücken sichtbar, keine Freigabe. Materialmaximum über zeitlich getrennte Phasen.
+
+V0.73.09i.2: Phasenbezogene Vorschau, Abschlussspiel statt nicht belegter Abschlussphase, begrenzte Rückwärtssuche. Keine Freigabe.
+
+V0.73.09i.2: internal preview permits up to two adjacent identical low-risk groups per coach; no release.
+
+V0.73.09i.4: gemeinsame interne Vorschau; Altbestand via Adapter, Pilotübungen nur explizit, keine Freigabe.
+
+V0.73.09i.4: Phasendiagnose und konservative Mehrfachbetreuung auch für bestehende Passspiel-Datensätze. Keine Freigabe.
+
+V0.73.09i.5: Vorschau mit zwei Trainerblöcken und bis zu vier Feldern; feste Gruppen, keine Freigabe.
+
+V0.73.09i.6: Editable internal preview; manual changes session-only and unverified.
+
+V0.73.09i.7: Einzelstationen in der internen Vorschau ersetzen und zurücksetzen. Manuelle Änderungen sind nicht organisationsgeprüft und nicht persistent.
+
+V0.73.09i.8: Manuelle Stationsaufteilung, Spielerzahlen, Entfernen und Zurücksetzen; nur Vorschau, keine automatische Freigabe.
+
+V0.73.09j: interne Vorschau mit wählbaren Übungsrunden und Wechselzeit; keine Live-Timer-Anbindung.
+
+V0.73.09j.1: Interner Stationstimer mit Pause, Reset und Wechselansagen. Keine Freigabe.
+
+V0.73.09k: separate private Torschuss preparation screen; regular generator unchanged. Drafts remain blocked.
+
+V0.73.09k.1: Ein lokaler Testplan speicherbar, getrennt von regulären Plänen. Kein Backup-Export; erneutes Speichern ersetzt den Testplan.
+
+V0.73.09k.2: Durchgaengiger Testtraining-Timer; keine Freigabe.
+
+V0.73.10a.1: Timer-Steuervariable vor Navigation initialisiert.
+
+V0.73.10a.3: Altersnormalisierung, phasenbezogene Spielform-Auswahl, explizite Torhüterzahl. Testplanung, keine Freigabe.
+
+V0.73.10c.1: Kompakte, standardmäßig geschlossene Trainingsphasen in der Torschuss-Testplanung.
+
+V0.73.10c.2: station timer presentation aligned with regular live view; timing logic unchanged.
+
+V0.73.10c.3: subgroup suggestions for empty phases; manual allocation required.
+
+V0.73.10: private smartphone test build; timer preview uses positive-duration steps only; single-step timer explicitly labelled. Rights and device testing pending.
+
+V0.73.12i.2: 75 Coaching- und Organisationshinweise aktualisiert, 14 Kurzabläufe angepasst. Medien und Rechte offen; interner Entwurf.
+
+V0.73.12i.2: six static SVG corrections; animation alignment pending.
+
+V0.73.12i.3: 20 animation frames synchronized with selected static graphic corrections. Internal draft.
+
+V0.73.12i.4: 17 Sprachcoach-Texte angepasst; TA-014 Schrittregel im Kurzablauf vereinheitlicht. Interner Entwurf, keine öffentliche Freigabe.
+
+V0.73.12j.2: TA-018 jump diagram and frames; TA-018/030 focus tags; related variants metadata (not selection logic). Internal draft.
+
+V0.73.12j.3: Rollballspiel TA-044: Handrollen und Stillstand mit Ball in Sprachcoach und Medienbeschriftung präzisiert. Entwurfsstatus unverändert.
+
+V0.73.13: Kontrollierter interner Smartphone-Test. App- und Worker-Version synchronisiert. Keine oeffentliche Freigabe.
+
+## V0.74.00 – Beta-Kandidat
+Versionsanzeigen synchronisiert. 75 neue Übungen bleiben Entwürfe; keine Rechtefreigabe. Öffentliche Bereitstellung erst nach eigener Rechteentscheidung. Historische Hinweise gelten für die jeweiligen Entwicklungsstände.
